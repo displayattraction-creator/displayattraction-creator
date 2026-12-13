@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Display Attraction 👋
 
-<!--
-**displayattraction-creator/displayattraction-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Developer, Application Security & Mobile Performance Toolkit Builder focused on **safe-by-default AI coding workflows**, **zero-dependency offline tooling**, and **production software reliability**.
 
-Here are some ideas to get you started:
+- 🔭 Highlight Project: **[claude-code-toolkit](https://github.com/displayattraction-creator/claude-code-toolkit)** — Open-source `Apache-2.0` AI Security Engineer & Full-Stack Engineering Skill Suite (`18` AppSec domains, offline Python `3.9+` scanners & catalogs, Flutter/Android Hang & ANR remediation, Reuse-First Navigation policies, Token-Efficient Memory templates, UI/UX, SEO, and Agent Harness security)
+- 🛠️ Focus Areas: Application Security (`OWASP`), Python `3.9+` Stdlib Automation, Flutter & Android Performance/Stability, React/Next.js/Tailwind UI Engineering, DevSecOps
+- 📫 Contact: **displayattraction@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Open-Source Toolkit
+
+| Repository | Stack | Focus |
+| :--- | :--- | :--- |
+| [**claude-code-toolkit**](https://github.com/displayattraction-creator/claude-code-toolkit) | Python `3.9+`, Markdown Skills, GitHub Actions | Autonomous Security Auditing, Safe Scanners, UI/SEO/Flutter Playbooks & Cross-Agent Setup (`Antigravity`, `Codex`, `Claude Code`) |
